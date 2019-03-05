@@ -1,13 +1,10 @@
-# Welcome to the VPS-project Wiki!
+# Administration système et réseaux II - projet!
 
-## How to install the service ?
+## Client
+L’entreprise WoodyToys (WT), fabrique artisanale de jouets en bois.
 
-## How to configure the service ?
+## Le schéma réseau Woodytoys
+//a venir
 
-## How to maintain the service ?
-
-## How to make sure it works ?
-
-## How to troubleshoot service in case of failure ?
 
 
