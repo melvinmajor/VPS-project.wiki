@@ -17,7 +17,6 @@ Schéma physique du réseau de l'entreprise :
 
 ## Le Dialplan
 
-- **1230 :** VoiceMail WoodyToys
 - **301 :** Direction
 - **302 :** Secrétariat
 - **311 :** Atelier (ouvriers)
@@ -30,3 +29,7 @@ Schéma physique du réseau de l'entreprise :
 - **334 :** Melvin Campos Casares (commercial)
 - **335 :** John Doe (commercial)
 - **336 :** Albert Dupont (commercial)
+
+Le _**VoiceMail WoodyToys**_ peut être joint au numéro suivant : **1230**
+
+Les informations de connexion étant des informations sensibles, ils seront donné à part et ne seront pas disponible sur ce Wiki.
