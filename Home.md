@@ -2,6 +2,8 @@
 
 Guillaume VANDEN HERREWEGEN - Hubert VAN DE WALLE - Melvin CAMPOS CASARES
 
+<p align="center"><img src ="https://github.com/melvinmajor/VPS-project/blob/master/wiki/wt-logo.png" /></p>
+
 ## Client
 L’entreprise WoodyToys (WT), fabrique artisanale de jouets en bois.
 
