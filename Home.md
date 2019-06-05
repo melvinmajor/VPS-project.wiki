@@ -40,20 +40,22 @@ Schéma physique du réseau de l'entreprise :
 
 ### Voice-Over IP
 
+- **1230 :** VoiceMail WoodyToys
 - **301 :** Direction
 - **302 :** Secrétariat
-- **311 :** Atelier (ouvriers)
-- **312 :** Hangar (ouvriers)
-- **321 :** Michel Roux (service comptable)
-- **322 :** Christine Garcia (service comptable)
-- **331 :** Service Commercial
-- **332 :** Hubert Van De Walle (commercial)
-- **333 :** Guillaume Vanden Herrewegen (commercial)
-- **334 :** Melvin Campos Casares (commercial)
-- **335 :** John Doe (commercial)
-- **336 :** Albert Dupont (commercial)
-
-Le _**VoiceMail WoodyToys**_ peut être joint au numéro suivant : **1230**
+- **Ouvriers :**
+  - **311 :** Atelier
+  - **312 :** Hangar
+- **Service comptabilité :**
+  - **321 :** Michel Roux
+  - **322 :** Christin Garcia
+- **Commerciaux :**
+  - **331 :** Service Commercial
+  - **332 :** Hubert Van De Walle
+  - **333 :** Guillaume Vanden Herrewegen
+  - **334 :** Melvin Campos Casares
+  - **335 :** John Doe
+  - **336 :** Albert Dupont
 
 Il est bien entendu possible de créer de nouveaux utilisateurs dans le service comptabilité ainsi que pour les commerciaux.
 Dans la configuration du DialPlan, il a été pensé de créer des numéros de 300 à 399 inclus.
